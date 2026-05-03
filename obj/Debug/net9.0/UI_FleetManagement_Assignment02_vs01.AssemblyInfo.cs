@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UI_FleetManagement_Assignment02_vs01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+50fbbda40916580dfda86fa4bf4f820e3740307c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de585da498ecfbd2b9ac7fef1656f5f76b117a01")]
 [assembly: System.Reflection.AssemblyProductAttribute("UI_FleetManagement_Assignment02_vs01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UI_FleetManagement_Assignment02_vs01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

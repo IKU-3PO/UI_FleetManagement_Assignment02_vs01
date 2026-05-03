@@ -9,7 +9,6 @@
 
     <ItemGroup>
       <Folder Include="DIAGRAMS\" />
-      <Folder Include="DOCU\" />
       <Folder Include="README\" />
       <Folder Include="REFLEXION\" />
     </ItemGroup>

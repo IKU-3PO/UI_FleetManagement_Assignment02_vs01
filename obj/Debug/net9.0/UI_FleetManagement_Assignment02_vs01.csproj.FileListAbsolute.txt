@@ -1,0 +1,15 @@
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.AssemblyInfoInputs.cache
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.AssemblyInfo.cs
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.csproj.CoreCompileInputs.cache
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.sourcelink.json
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\bin\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.exe
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\bin\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.deps.json
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\bin\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.runtimeconfig.json
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\bin\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.dll
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\bin\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.pdb
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.dll
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\refint\UI_FleetManagement_Assignment02_vs01.dll
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.pdb
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\UI_FleetManagement_Assignment02_vs01.genruntimeconfig.cache
+C:\Users\Isabella.Krall\RiderProjects\UI_FleetManagement_Assignment02_vs01\obj\Debug\net9.0\ref\UI_FleetManagement_Assignment02_vs01.dll
