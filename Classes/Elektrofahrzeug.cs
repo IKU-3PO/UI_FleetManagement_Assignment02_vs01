@@ -1,4 +1,4 @@
-namespace UI_FleetManagement_Assignment02_vs01;
+namespace UI_FleetManagement_Assignment02_vs01
 
 
 {
@@ -98,3 +98,5 @@ namespace UI_FleetManagement_Assignment02_vs01;
                    $"Batterie: {BatteryLevel:F1}/{BatteryCapacity} kWh";
         }
     }
+}
+

@@ -1,16 +1,16 @@
-namespace UI_FleetManagement_Assignment02_vs01;
+namespace UI_FleetManagement_Assignment02_vs01
 
 
 {
     /// <summary>
-    /// Stellt einen Benzinmotor dar.
+    /// Stellt einen Dieselmotor dar.
     /// </summary>
-    public class BenzinMotor : IMotor
+    public class DieselMotor : IMotor
     {
         /// <summary>
         /// Typ des Motors.
         /// </summary>
-        public string Typ => "Benzin";
+        public string Typ => "Diesel";
 
         /// <summary>
         /// Motorleistung in Kilowatt.
@@ -31,9 +31,9 @@ namespace UI_FleetManagement_Assignment02_vs01;
         private bool _istLaufend;
 
         /// <summary>
-        /// Erstellt einen neuen Benzinmotor.
+        /// Erstellt einen neuen Dieselmotor.
         /// </summary>
-        public BenzinMotor(double leistungKW, double verbrauchPro100Km)
+        public DieselMotor(double leistungKW, double verbrauchPro100Km)
         {
             LeistungKW = leistungKW;
             VerbrauchPro100Km = verbrauchPro100Km;

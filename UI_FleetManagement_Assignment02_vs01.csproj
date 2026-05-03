@@ -8,10 +8,8 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <Folder Include="Classes\" />
       <Folder Include="DIAGRAMS\" />
       <Folder Include="DOCU\" />
-      <Folder Include="Interfaces\" />
       <Folder Include="README\" />
       <Folder Include="REFLEXION\" />
     </ItemGroup>

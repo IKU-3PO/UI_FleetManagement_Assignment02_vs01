@@ -77,7 +77,7 @@ namespace UI_FleetManagement_Assignment02_vs01
 
                     case LKW lkw:
                         lkw.AktuelleLadung.Beladen(15.5, "Stückgut");
-                        Console.WriteLine($"Beladen: {LKW.AktuelleLadung.GewichtTonnen} t");
+                        Console.WriteLine($"Beladen: {lkw.AktuelleLadung.GewichtTonnen} t");
                         break;
                 }
 
